@@ -51,6 +51,10 @@ pip install -r requirements.txt
 
 streamlit run app.py
 
+## Project Demo
+
+[Watch the Handwritten Character Recognition Demo](demo.mp4)
+
 ## Limitations
 The application recognizes one handwritten
 character at a time. It does not recognize
